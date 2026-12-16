@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "D:\\c#\\Po 1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{282C3463-4AA5-4F89-AD85-B16A6DFF0DDE}|TestProject1\\TestProject1.csproj|d:\\c#\\po 1\\testproject1\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{282C3463-4AA5-4F89-AD85-B16A6DFF0DDE}|TestProject1\\TestProject1.csproj|solutionrelative:testproject1\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{45838066-093F-41F9-A577-F518AE41A809}|Po 1\\Po 1.csproj|d:\\c#\\po 1\\po 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{45838066-093F-41F9-A577-F518AE41A809}|Po 1\\Po 1.csproj|solutionrelative:po 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282C3463-4AA5-4F89-AD85-B16A6DFF0DDE}|TestProject1\\TestProject1.csproj|d:\\c#\\po 1\\testproject1\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282C3463-4AA5-4F89-AD85-B16A6DFF0DDE}|TestProject1\\TestProject1.csproj|solutionrelative:testproject1\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,17 +18,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Test1.cs",
               "DocumentMoniker": "D:\\c#\\Po 1\\TestProject1\\Test1.cs",
               "RelativeDocumentMoniker": "TestProject1\\Test1.cs",
               "ToolTip": "D:\\c#\\Po 1\\TestProject1\\Test1.cs",
               "RelativeToolTip": "TestProject1\\Test1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAADAAAAAAAAAA==",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAmwAEAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-22T08:41:20.414Z",
               "IsPinned": true,
@@ -48,13 +48,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\c#\\Po 1\\Po 1\\Program.cs",
               "RelativeDocumentMoniker": "Po 1\\Program.cs",
-              "ToolTip": "D:\\c#\\Po 1\\Po 1\\Program.cs*",
-              "RelativeToolTip": "Po 1\\Program.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAOAAAAAAAAAA==",
+              "ToolTip": "D:\\c#\\Po 1\\Po 1\\Program.cs",
+              "RelativeToolTip": "Po 1\\Program.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAcwIUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-22T08:37:41.967Z",
               "EditorCaption": ""
