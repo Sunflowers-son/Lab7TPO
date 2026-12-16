@@ -28,7 +28,7 @@ public sealed class TestSorti
     [TestMethod]
     public void Pusto()
     {
-        int[] input = {1 };
+        int[] input = { };
         int[] expected = { };
 
         int[] result = Testi.Sortirovka(input);

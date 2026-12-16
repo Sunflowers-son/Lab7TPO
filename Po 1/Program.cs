@@ -148,7 +148,7 @@ namespace Po_1
                 return false;
             }
             int limit = (int)Math.Sqrt(n);
-            for (int i = 3; i <= limit; i += 2)
+            for (int i = 4; i <= limit; i += 2)
             {
                 if (n % i == 0)
                 {
