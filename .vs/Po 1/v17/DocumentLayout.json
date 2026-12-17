@@ -28,10 +28,11 @@
               "RelativeDocumentMoniker": "TestProject1\\Test1.cs",
               "ToolTip": "D:\\c#\\Po 1\\TestProject1\\Test1.cs",
               "RelativeToolTip": "TestProject1\\Test1.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAowB4AAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwB4AAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-22T08:41:20.414Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -41,7 +42,7 @@
               "RelativeDocumentMoniker": "Po 1\\Program.cs",
               "ToolTip": "D:\\c#\\Po 1\\Po 1\\Program.cs",
               "RelativeToolTip": "Po 1\\Program.cs",
-              "ViewState": "AgIAAIQAAAAAAAAAAAAmwJEAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAE8AAAAAAAAAAAA0wGIAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-22T08:37:41.967Z",
               "IsPinned": true,

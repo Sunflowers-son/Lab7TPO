@@ -96,7 +96,7 @@ namespace Po_1
 
             for (int i = 2; i <= pos; i++)
             {
-                long next = prev + current; // F(n) = F(n-1) + F(n-2)
+                long next = prev + current+1; // F(n) = F(n-1) + F(n-2)
                 prev = current;
                 current = next;
             }
