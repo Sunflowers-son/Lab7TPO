@@ -143,7 +143,7 @@ namespace Po_1
             {
                 return true;
             }
-            if (n % 2 == 0)
+            if (n % 2 == 1)
             {
                 return false;
             }
